@@ -24,3 +24,17 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.Heading{
+font-size: 64px;
+font-weight: 700;
+line-height: 72px;
+}
+.Paragraph{
+font-size: 18px;
+line-height:32px;
+}
+.Navbar{
+font-size: 15px;
+font-weight:500;
+}
